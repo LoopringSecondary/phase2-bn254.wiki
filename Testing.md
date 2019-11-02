@@ -18,4 +18,4 @@ Instead of downloading a response file, create one like this:
 
 Now continue on starting from the random beacon steps as usual.
 
-Make sure to only run the setup code for circuits < 2**18 constraints!!! If not sufficient, increase `REQUIRED_POWER` but be prepared to wait even longer on some of the steps. But be warned, even at 18 some of the steps are pretty slow (10-30 minutes for some of the commands).
+Make sure to only run the setup code for circuits < 2**18 constraints (so in general only do circuits with 1 request/block)!!! If not sufficient, increase `REQUIRED_POWER` but be prepared to wait even longer on some of the steps. But be warned, even at 18 some of the steps are pretty slow (10-30 minutes for some of the commands).
