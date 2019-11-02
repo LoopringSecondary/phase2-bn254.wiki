@@ -1,0 +1,19 @@
+## Testing the trusted setup code
+
+To test the code in a reasonable time we'll have to do some small changes to the general instructions provided [here](https://github.com/Loopring/trusted_setup#instructions-for-the-coordinator).
+
+Before compiling the rust code, change the `REQUIRED_POWER` in `phase2-bn254-test/powersoftau/src/small_bn256/mod.rs` from 28 to 18:
+```
+const REQUIRED_POWER: usize = 18;
+```
+This will limit us to circuits of 2**18 constraints.
+
+Don't forget to `cargo build --release` in `powersoftau` to compile the code again if you already compiled it before.
+
+Instead of downloading a response file, create one like this:
+```bash
+../powersoftau/target/release/new_constrained &&
+../powersoftau/target/release/compute_constrained
+```
+
+Now continue on starting from the random beacon steps as usual.
