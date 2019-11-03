@@ -2,7 +2,7 @@
 
 To test the code in a reasonable time we'll have to do some small changes to the general instructions provided [here](https://github.com/Loopring/trusted_setup#instructions-for-the-coordinator).
 
-Before compiling the rust code, change the `REQUIRED_POWER` in `phase2-bn254-test/powersoftau/src/small_bn256/mod.rs` from 28 to 18:
+Before compiling the rust code, change the `REQUIRED_POWER` in `phase2-bn254/powersoftau/src/small_bn256/mod.rs` from 28 to 18:
 ```
 const REQUIRED_POWER: usize = 18;
 ```
